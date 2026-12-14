@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My account - Vestiment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <p>Free delivery on orders over 299 lei | 30-day returns</p>
+  </div>
+
+  <header class="header">
+    <div class="container header-continut">
+      <a href="index.html" class="logo">Vestiment</a>
+
+      <form class="cautare">
+        <input type="text" placeholder="Search products, brands, categories...">
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="actiuni">
+        <a href="profile.html">My account</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart (3)</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="meniu">
+    <input type="checkbox" id="meniu-bifa" class="bifa">
+    <label for="meniu-bifa" class="burger">
+      <span class="ico"><span></span><span></span><span></span></span>
+    </label>
+    <ul class="container">
+      <li><a href="women.html">Women</a></li>
+      <li><a href="men.html">Men</a></li>
+      <li><a href="kids.html">Kids</a></li>
+    </ul>
+  </nav>
+
+  <main class="container pagina">
+
+    <p class="cale"><a href="index.html">Home</a> &gt; My account</p>
+
+    <div class="profil">
+
+      <div class="profil-meniu">
+        <h3>Profile</h3>
+        <a href="profile.html" class="activ">Personal data</a>
+        <a href="#orders">Orders</a>
+        <a href="#">Addresses</a>
+        <a href="#">Payment methods</a>
+        <a href="#">Preferences</a>
+        <a href="index.html">Log out</a>
+      </div>
+
+      <div class="profil-continut">
+        <h1>Profile</h1>
+        <p class="subtitlu">Manage your personal information and account preferences.</p>
+
+        <div class="profil-sus">
+          <form class="formular-profil">
+            <h2>Personal data</h2>
+            <label for="nume">Name</label>
+            <input type="text" id="nume">
+            <label for="email">Email</label>
+            <input type="email" id="email">
+            <label for="tel">Phone</label>
+            <input type="tel" id="tel">
+            <label for="parola">Password</label>
+            <input type="password" id="parola">
+            <button type="submit" class="buton">Save changes</button>
+          </form>
+
+          <div class="poza">
+            <div class="poza-casuta">&#9786;</div>
+            <a href="#">Change photo</a>
+          </div>
+        </div>
+
+        <div class="istoric" id="orders">
+          <h2>Order history</h2>
+          <div class="tabel-wrap">
+            <table>
+              <tr>
+                <th>Order no.</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Total</th>
+              </tr>
+              <tr>
+                <td>#10025</td>
+                <td>15 May 2024</td>
+                <td><span class="punct verde"></span>Delivered</td>
+                <td>259.00 lei</td>
+              </tr>
+              <tr>
+                <td>#09987</td>
+                <td>02 May 2024</td>
+                <td><span class="punct galben"></span>Processing</td>
+                <td>189.00 lei</td>
+              </tr>
+              <tr>
+                <td>#09912</td>
+                <td>18 Apr 2024</td>
+                <td><span class="punct verde"></span>Delivered</td>
+                <td>329.00 lei</td>
+              </tr>
+            </table>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </main>
+
+  <footer class="subsol">
+    <div class="container subsol-continut">
+      <div class="coloana">
+        <h4>Shopping</h4>
+        <a href="women.html">Women</a>
+        <a href="men.html">Men</a>
+        <a href="kids.html">Kids</a>
+        <a href="#">Sale</a>
+      </div>
+      <div class="coloana">
+        <h4>Help</h4>
+        <a href="#">Delivery</a>
+        <a href="#">Returns and refunds</a>
+        <a href="#">Size guide</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="coloana">
+        <h4>About us</h4>
+        <a href="#">About the company</a>
+        <a href="#">Terms and conditions</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+      <div class="coloana">
+        <h4>Payment methods</h4>
+        <p>Visa</p>
+        <p>Mastercard</p>
+        <p>Cash on delivery</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

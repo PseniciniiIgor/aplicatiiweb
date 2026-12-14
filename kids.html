@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kids - Vestiment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <p>Free delivery on orders over 299 lei | 30-day returns</p>
+  </div>
+
+  <header class="header">
+    <div class="container header-continut">
+      <a href="index.html" class="logo">Vestiment</a>
+
+      <form class="cautare">
+        <input type="text" placeholder="Search products, brands, categories...">
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="actiuni">
+        <a href="profile.html">My account</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart (3)</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="meniu">
+    <input type="checkbox" id="meniu-bifa" class="bifa">
+    <label for="meniu-bifa" class="burger">
+      <span class="ico"><span></span><span></span><span></span></span>
+    </label>
+    <ul class="container">
+      <li><a href="women.html">Women</a></li>
+      <li><a href="men.html">Men</a></li>
+      <li><a href="kids.html" class="activ">Kids</a></li>
+    </ul>
+  </nav>
+
+  <main class="container pagina">
+
+    <p class="cale"><a href="index.html">Home</a> &gt; Kids</p>
+
+    <div class="catalog">
+
+      <form class="filtre">
+        <input type="checkbox" id="filtre-bifa" class="bifa">
+        <label for="filtre-bifa" class="filtre-eticheta">
+          <span class="ico"><span></span><span></span><span></span></span>
+          Filters
+        </label>
+        <div class="filtre-continut">
+        <div class="filtru">
+          <h4>SIZE</h4>
+          <label><input type="checkbox">2-3 years</label>
+          <label><input type="checkbox">4-5 years</label>
+          <label><input type="checkbox">6-7 years</label>
+          <label><input type="checkbox">8-9 years</label>
+          <label><input type="checkbox">10-12 years</label>
+        </div>
+        <div class="filtru">
+          <h4>COLOR</h4>
+          <div class="culori">
+            <span class="culoare c-alb"></span>
+            <span class="culoare c-negru"></span>
+            <span class="culoare c-gri"></span>
+            <span class="culoare c-albastru"></span>
+            <span class="culoare c-verde"></span>
+            <span class="culoare c-rosu"></span>
+          </div>
+        </div>
+        <div class="filtru pret-filtru">
+          <h4>PRICE</h4>
+          <input type="range" min="0" max="500" value="500">
+          <div class="pret-casete">
+            <input type="number" placeholder="0">
+            <span>lei</span>
+            <input type="number" placeholder="500">
+          </div>
+        </div>
+        <div class="filtru">
+          <h4>BRAND</h4>
+          <label><input type="checkbox">Little Star</label>
+          <label><input type="checkbox">Happy Kids</label>
+          <label><input type="checkbox">Basic Style</label>
+          <label><input type="checkbox">Mini Sport</label>
+          <label><input type="checkbox">Tiny Town</label>
+        </div>
+        <div class="filtru">
+          <h4>STYLE</h4>
+          <label><input type="checkbox">Casual</label>
+          <label><input type="checkbox">Party</label>
+          <label><input type="checkbox">Sport</label>
+          <label><input type="checkbox">School</label>
+          <label><input type="checkbox">Winter</label>
+        </div>
+        <button type="reset" class="reset">Reset filters</button>
+        </div>
+      </form>
+
+      <section class="lista">
+        <div class="sortare">
+          <h1>Kids</h1>
+          <form>
+            <label for="sortare">Sort by</label>
+            <select id="sortare">
+              <option>Relevance</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+              <option>Newest</option>
+            </select>
+          </form>
+        </div>
+
+        <div class="grila">
+          <div class="card">
+            <img src="#" alt="Printed T-Shirt">
+            <h3>Printed T-Shirt</h3>
+            <p class="card-pret"><span>49 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>2-3</span><span>4-5</span><span>6-7</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Denim Shorts">
+            <h3>Denim Shorts</h3>
+            <p class="card-pret"><span>69 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>4-5</span><span>6-7</span><span>8-9</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Hooded Jacket">
+            <h3>Hooded Jacket</h3>
+            <p class="card-pret"><span>129 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>4-5</span><span>6-7</span><span>8-9</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Cotton Dress">
+            <h3>Cotton Dress</h3>
+            <p class="card-pret"><span>89 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>2-3</span><span>4-5</span><span>6-7</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Jogger Pants">
+            <h3>Jogger Pants</h3>
+            <p class="card-pret"><span>79 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>6-7</span><span>8-9</span><span>10-12</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Knitted Sweater">
+            <h3>Knitted Sweater</h3>
+            <p class="card-pret"><span>99 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>2-3</span><span>4-5</span><span>6-7</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Rain Coat">
+            <h3>Rain Coat</h3>
+            <p class="card-pret"><span>119 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>4-5</span><span>6-7</span><span>8-9</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Pajama Set">
+            <h3>Pajama Set</h3>
+            <p class="card-pret"><span>59 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>2-3</span><span>4-5</span><span>6-7</span><span>8-9</span></div>
+          </div>
+        </div>
+
+        <div class="paginare">
+          <a href="#">&lt;</a>
+          <a href="#" class="activ">1</a>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">4</a>
+          <a href="#">5</a>
+          <a href="#">&gt;</a>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="subsol">
+    <div class="container subsol-continut">
+      <div class="coloana">
+        <h4>Shopping</h4>
+        <a href="women.html">Women</a>
+        <a href="men.html">Men</a>
+        <a href="kids.html">Kids</a>
+        <a href="#">Sale</a>
+      </div>
+      <div class="coloana">
+        <h4>Help</h4>
+        <a href="#">Delivery</a>
+        <a href="#">Returns and refunds</a>
+        <a href="#">Size guide</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="coloana">
+        <h4>About us</h4>
+        <a href="#">About the company</a>
+        <a href="#">Terms and conditions</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+      <div class="coloana">
+        <h4>Payment methods</h4>
+        <p>Visa</p>
+        <p>Mastercard</p>
+        <p>Cash on delivery</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

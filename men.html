@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men - Vestiment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="topbar">
+    <p>Free delivery on orders over 299 lei | 30-day returns</p>
+  </div>
+
+  <header class="header">
+    <div class="container header-continut">
+      <a href="index.html" class="logo">Vestiment</a>
+
+      <form class="cautare">
+        <input type="text" placeholder="Search products, brands, categories...">
+        <button type="submit">Search</button>
+      </form>
+
+      <div class="actiuni">
+        <a href="profile.html">My account</a>
+        <a href="wishlist.html">Wishlist</a>
+        <a href="cart.html">Cart (3)</a>
+      </div>
+    </div>
+  </header>
+
+  <nav class="meniu">
+    <input type="checkbox" id="meniu-bifa" class="bifa">
+    <label for="meniu-bifa" class="burger">
+      <span class="ico"><span></span><span></span><span></span></span>
+    </label>
+    <ul class="container">
+      <li><a href="women.html">Women</a></li>
+      <li><a href="men.html" class="activ">Men</a></li>
+      <li><a href="kids.html">Kids</a></li>
+    </ul>
+  </nav>
+
+  <main class="container pagina">
+
+    <p class="cale"><a href="index.html">Home</a> &gt; Men</p>
+
+    <div class="catalog">
+
+      <form class="filtre">
+        <input type="checkbox" id="filtre-bifa" class="bifa">
+        <label for="filtre-bifa" class="filtre-eticheta">
+          <span class="ico"><span></span><span></span><span></span></span>
+          Filters
+        </label>
+        <div class="filtre-continut">
+        <div class="filtru">
+          <h4>SIZE</h4>
+          <label><input type="checkbox">S</label>
+          <label><input type="checkbox">M</label>
+          <label><input type="checkbox">L</label>
+          <label><input type="checkbox">XL</label>
+          <label><input type="checkbox">XXL</label>
+        </div>
+        <div class="filtru">
+          <h4>COLOR</h4>
+          <div class="culori">
+            <span class="culoare c-alb"></span>
+            <span class="culoare c-negru"></span>
+            <span class="culoare c-gri"></span>
+            <span class="culoare c-albastru"></span>
+            <span class="culoare c-verde"></span>
+            <span class="culoare c-rosu"></span>
+          </div>
+        </div>
+        <div class="filtru pret-filtru">
+          <h4>PRICE</h4>
+          <input type="range" min="0" max="500" value="500">
+          <div class="pret-casete">
+            <input type="number" placeholder="0">
+            <span>lei</span>
+            <input type="number" placeholder="500">
+          </div>
+        </div>
+        <div class="filtru">
+          <h4>BRAND</h4>
+          <label><input type="checkbox">Urban Man</label>
+          <label><input type="checkbox">Classic</label>
+          <label><input type="checkbox">Basic Style</label>
+          <label><input type="checkbox">Denim Co</label>
+          <label><input type="checkbox">Active</label>
+        </div>
+        <div class="filtru">
+          <h4>STYLE</h4>
+          <label><input type="checkbox">Casual</label>
+          <label><input type="checkbox">Business</label>
+          <label><input type="checkbox">Sport</label>
+          <label><input type="checkbox">Street</label>
+          <label><input type="checkbox">Smart</label>
+        </div>
+        <button type="reset" class="reset">Reset filters</button>
+        </div>
+      </form>
+
+      <section class="lista">
+        <div class="sortare">
+          <h1>Men</h1>
+          <form>
+            <label for="sortare">Sort by</label>
+            <select id="sortare">
+              <option>Relevance</option>
+              <option>Price: low to high</option>
+              <option>Price: high to low</option>
+              <option>Newest</option>
+            </select>
+          </form>
+        </div>
+
+        <div class="grila">
+          <div class="card">
+            <img src="#" alt="Cotton T-Shirt">
+            <h3>Cotton T-Shirt</h3>
+            <p class="card-pret"><span>69 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Oxford Shirt">
+            <h3>Oxford Shirt</h3>
+            <p class="card-pret"><span>149 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>S</span><span>M</span><span>L</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Slim Fit Jeans">
+            <h3>Slim Fit Jeans</h3>
+            <p class="card-pret"><span>199 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>30</span><span>32</span><span>34</span><span>36</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Wool Sweater">
+            <h3>Wool Sweater</h3>
+            <p class="card-pret"><span>179 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Chino Trousers">
+            <h3>Chino Trousers</h3>
+            <p class="card-pret"><span>159 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>30</span><span>32</span><span>34</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Bomber Jacket">
+            <h3>Bomber Jacket</h3>
+            <p class="card-pret"><span>259 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>M</span><span>L</span><span>XL</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Hooded Sweatshirt">
+            <h3>Hooded Sweatshirt</h3>
+            <p class="card-pret"><span>139 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+          </div>
+          <div class="card">
+            <img src="#" alt="Polo Shirt">
+            <h3>Polo Shirt</h3>
+            <p class="card-pret"><span>89 lei</span> <a href="wishlist.html" class="inima">&#9825;</a></p>
+            <div class="marimi"><span>S</span><span>M</span><span>L</span><span>XL</span></div>
+          </div>
+        </div>
+
+        <div class="paginare">
+          <a href="#">&lt;</a>
+          <a href="#" class="activ">1</a>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">4</a>
+          <a href="#">5</a>
+          <a href="#">&gt;</a>
+        </div>
+      </section>
+
+    </div>
+
+  </main>
+
+  <footer class="subsol">
+    <div class="container subsol-continut">
+      <div class="coloana">
+        <h4>Shopping</h4>
+        <a href="women.html">Women</a>
+        <a href="men.html">Men</a>
+        <a href="kids.html">Kids</a>
+        <a href="#">Sale</a>
+      </div>
+      <div class="coloana">
+        <h4>Help</h4>
+        <a href="#">Delivery</a>
+        <a href="#">Returns and refunds</a>
+        <a href="#">Size guide</a>
+        <a href="#">Contact</a>
+      </div>
+      <div class="coloana">
+        <h4>About us</h4>
+        <a href="#">About the company</a>
+        <a href="#">Terms and conditions</a>
+        <a href="#">Privacy</a>
+        <a href="#">Cookies</a>
+      </div>
+      <div class="coloana">
+        <h4>Payment methods</h4>
+        <p>Visa</p>
+        <p>Mastercard</p>
+        <p>Cash on delivery</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

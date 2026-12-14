@@ -27,6 +27,7 @@ img {
 
 .container {
   width: 1200px;
+  max-width: 100%;
   margin: 0 auto;
 }
 
@@ -47,11 +48,12 @@ img {
   font-size: 16px;
   font-weight: bold;
   border-radius: 5px;
+  border: none;
+  cursor: pointer;
 }
 
 .buton:hover {
   background-color: #fb0000;
-  
 }
 
 .buton-alb {
@@ -153,6 +155,40 @@ img {
   font-weight: bold;
 }
 
+.meniu .activ {
+  font-weight: bold;
+  border-bottom: 3px solid #000000;
+}
+
+.bifa {
+  display: none;
+}
+
+.burger {
+  display: none;
+}
+
+.filtre-eticheta {
+  display: none;
+}
+
+.ico {
+  display: block;
+  width: 26px;
+}
+
+.ico span {
+  display: block;
+  width: 26px;
+  height: 3px;
+  margin-bottom: 5px;
+  background-color: #000000;
+}
+
+.ico span:last-child {
+  margin-bottom: 0;
+}
+
 .hero {
   height: 440px;
   background-color: #f2f2f0;
@@ -210,7 +246,6 @@ img {
 .categorie:hover span {
   color: #000000;
 }
-
 
 .produse {
   display: flex;
@@ -276,7 +311,6 @@ img {
 .promo p {
   font-size: 16px;
 }
-
 
 .avantaje {
   margin-top: 60px;
@@ -379,4 +413,954 @@ img {
 .coloana a:hover {
   color: #ffffff;
   text-decoration: underline;
+}
+
+.pagina {
+  padding-top: 25px;
+  padding-bottom: 60px;
+}
+
+.pagina h1 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.pagina h1 span {
+  font-size: 20px;
+  font-weight: normal;
+  color: #555555;
+}
+
+.subtitlu {
+  font-size: 15px;
+  color: #555555;
+  margin-bottom: 25px;
+}
+
+.cale {
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.cale a {
+  color: #555555;
+}
+
+.cale a:hover {
+  text-decoration: underline;
+}
+
+.catalog {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.filtre {
+  width: 220px;
+  border: 1px solid #dddddd;
+}
+
+.filtru {
+  padding: 15px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.filtru h4 {
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+.filtru label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  cursor: pointer;
+}
+
+.filtru label input {
+  margin-right: 8px;
+}
+
+.culori {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.culoare {
+  width: 24px;
+  height: 24px;
+  margin: 0 8px 8px 0;
+  border: 1px solid #999999;
+  border-radius: 50%;
+}
+
+.c-alb { background-color: #ffffff; }
+.c-negru { background-color: #000000; }
+.c-gri { background-color: #aaaaaa; }
+.c-albastru { background-color: #3a5a8c; }
+.c-verde { background-color: #4f7a4f; }
+.c-rosu { background-color: #c8372d; }
+
+.pret-filtru input[type="range"] {
+  width: 100%;
+}
+
+.pret-casete {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+}
+
+.pret-casete input {
+  width: 70px;
+  height: 32px;
+  padding: 0 8px;
+  border: 1px solid #cccccc;
+}
+
+.filtre .reset {
+  width: 100%;
+  height: 44px;
+  font-size: 14px;
+  background-color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.filtre .reset:hover {
+  background-color: #f2f2f2;
+}
+
+.lista {
+  width: 940px;
+}
+
+.sortare {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.sortare h1 {
+  margin-bottom: 0;
+}
+
+.sortare label {
+  font-size: 14px;
+}
+
+.sortare select {
+  height: 36px;
+  margin-left: 8px;
+  padding: 0 10px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+}
+
+.grila {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.card {
+  width: 220px;
+  margin-bottom: 20px;
+  padding: 12px;
+  border: 1px solid #dddddd;
+}
+
+.card:hover {
+  border-color: #000000;
+}
+
+.card img {
+  width: 100%;
+  height: 190px;
+  margin-bottom: 12px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+}
+
+.card-pret {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.inima {
+  font-size: 22px;
+}
+
+.inima:hover {
+  color: #c8372d;
+}
+
+.marimi span {
+  display: inline-block;
+  margin: 0 3px 4px 0;
+  padding: 2px 6px;
+  font-size: 12px;
+  border: 1px solid #999999;
+}
+
+.paginare {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.paginare a {
+  width: 34px;
+  height: 34px;
+  margin: 0 5px;
+  line-height: 34px;
+  text-align: center;
+  border: 1px solid #cccccc;
+}
+
+.paginare a:hover {
+  background-color: #f2f2f2;
+}
+
+.paginare .activ {
+  color: #ffffff;
+  background-color: #000000;
+  border-color: #000000;
+}
+
+.profil {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.profil-meniu {
+  width: 230px;
+  border: 1px solid #dddddd;
+}
+
+.profil-meniu h3 {
+  padding: 15px;
+  font-size: 18px;
+  border-bottom: 1px solid #dddddd;
+}
+
+.profil-meniu a {
+  display: block;
+  padding: 14px 15px;
+  font-size: 15px;
+  border-bottom: 1px solid #eeeeee;
+}
+
+.profil-meniu a:hover,
+.profil-meniu .activ {
+  background-color: #f2f2f2;
+}
+
+.profil-meniu .activ {
+  font-weight: bold;
+}
+
+.profil-continut {
+  width: 930px;
+}
+
+.profil-sus {
+  display: flex;
+  justify-content: space-between;
+}
+
+.formular-profil {
+  width: 560px;
+}
+
+.formular-profil h2,
+.istoric h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.formular-profil label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.formular-profil input {
+  width: 100%;
+  height: 42px;
+  margin-bottom: 14px;
+  padding: 0 12px;
+  font-size: 15px;
+  border: 1px solid #cccccc;
+  border-radius: 5px;
+}
+
+.poza {
+  width: 200px;
+  text-align: center;
+}
+
+.poza-casuta {
+  width: 200px;
+  height: 200px;
+  margin-bottom: 10px;
+  line-height: 200px;
+  font-size: 60px;
+  color: #bbbbbb;
+  background-color: #eeeeee;
+  border: 1px solid #dddddd;
+}
+
+.poza a {
+  font-size: 14px;
+  text-decoration: underline;
+}
+
+.istoric {
+  margin-top: 40px;
+  padding-top: 25px;
+  border-top: 1px solid #dddddd;
+}
+
+.tabel-wrap {
+  overflow-x: auto;
+}
+
+.istoric table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.istoric th,
+.istoric td {
+  padding: 12px 15px;
+  font-size: 14px;
+  text-align: left;
+  border: 1px solid #dddddd;
+}
+
+.istoric th {
+  background-color: #f2f2f0;
+}
+
+.punct {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  margin-right: 8px;
+  border-radius: 50%;
+}
+
+.verde { background-color: #2e9b3e; }
+.galben { background-color: #e0b000; }
+
+.lista-dorinte {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+.dorinta {
+  position: relative;
+  width: 385px;
+  margin-bottom: 25px;
+  border: 1px solid #dddddd;
+}
+
+.dorinta img {
+  width: 100%;
+  height: 200px;
+}
+
+.sterge {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 22px;
+  color: #000000;
+}
+
+.sterge:hover {
+  color: #c8372d;
+}
+
+.dorinta-info {
+  padding: 15px;
+}
+
+.dorinta-info h3 {
+  font-size: 18px;
+  margin-bottom: 4px;
+}
+
+.dorinta-info p {
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.dorinta-info select {
+  width: 100%;
+  height: 34px;
+  margin-bottom: 10px;
+  padding: 0 8px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  background-color: #ffffff;
+}
+
+.dorinta-info .buton {
+  display: block;
+  padding: 10px;
+  font-size: 14px;
+  text-align: center;
+}
+
+.gol {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border: 1px solid #dddddd;
+}
+
+.gol h4 {
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.gol p {
+  font-size: 14px;
+  color: #555555;
+}
+
+.gol .sageata {
+  font-size: 28px;
+}
+
+.cos {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.cos-produse {
+  width: 780px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+}
+
+.cos-rand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+  border-bottom: 1px solid #cccccc;
+}
+
+.cos-rand:last-child {
+  border-bottom: none;
+}
+
+.cos-rand img {
+  width: 100px;
+  height: 100px;
+}
+
+.cos-info {
+  width: 250px;
+}
+
+.cos-info h3 {
+  font-size: 18px;
+  margin-bottom: 6px;
+}
+
+.cos-info p {
+  font-size: 13px;
+  margin-bottom: 4px;
+  color: #444444;
+}
+
+.cos-info input {
+  width: 70px;
+  height: 36px;
+  margin-top: 6px;
+  padding: 0 8px;
+  font-size: 15px;
+  border: 1px solid #000000;
+  border-radius: 4px;
+}
+
+.cos-pret {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.cos-sterge {
+  font-size: 14px;
+}
+
+.cos-sterge:hover {
+  color: #c8372d;
+  text-decoration: underline;
+}
+
+.sumar {
+  width: 380px;
+  padding: 25px;
+  border: 1px solid #000000;
+  border-radius: 5px;
+}
+
+.sumar h2 {
+  font-size: 22px;
+  margin-bottom: 15px;
+}
+
+.sumar-rand {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+.sumar-total {
+  padding-top: 15px;
+  margin-top: 15px;
+  margin-bottom: 20px;
+  border-top: 1px solid #000000;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.sumar .buton {
+  display: block;
+  text-align: center;
+}
+
+.sigur {
+  margin: 15px 0;
+  padding-bottom: 20px;
+  font-size: 14px;
+  text-align: center;
+  border-bottom: 1px solid #cccccc;
+}
+
+.sumar h4 {
+  margin-bottom: 10px;
+}
+
+.cod {
+  display: flex;
+}
+
+.cod input {
+  width: 100%;
+  height: 42px;
+  padding: 0 10px;
+  font-size: 14px;
+  border: 1px solid #cccccc;
+  border-radius: 5px 0 0 5px;
+}
+
+.cod button {
+  width: 100px;
+  height: 42px;
+  font-size: 14px;
+  background-color: #ffffff;
+  border: 1px solid #000000;
+  border-radius: 0 5px 5px 0;
+  cursor: pointer;
+}
+
+.cod button:hover {
+  background-color: #eeeeee;
+}
+
+@media (max-width: 1240px) {
+  .container {
+    padding: 0 15px;
+  }
+
+  .lista,
+  .profil-continut {
+    width: calc(100% - 245px);
+  }
+
+  .card {
+    width: 31%;
+  }
+
+  .dorinta {
+    width: 48.5%;
+  }
+
+  .cos-produse {
+    width: calc(100% - 395px);
+  }
+
+  .hero-imagine {
+    width: 45%;
+    height: auto;
+    aspect-ratio: 14 / 9;
+  }
+
+  .hero-text {
+    width: 50%;
+  }
+
+  .categorie {
+    width: 15%;
+  }
+
+  .categorie img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 4;
+  }
+
+  .produs {
+    width: 23.5%;
+  }
+
+  .produs img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 285 / 360;
+  }
+
+  .avantaj {
+    width: 23%;
+  }
+
+  .coloana {
+    width: 23%;
+  }
+
+  .cautare input {
+    width: 280px;
+  }
+}
+
+@media (max-width: 800px) {
+  .header {
+    height: auto;
+    padding: 15px 0;
+  }
+
+  .header-continut {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .cautare {
+    width: 100%;
+    margin: 12px 0;
+  }
+
+  .cautare input {
+    width: 100%;
+  }
+
+  .actiuni a:first-child {
+    margin-left: 0;
+  }
+
+  .meniu {
+    height: auto;
+  }
+
+  .burger {
+    display: block;
+    width: 60px;
+    padding: 12px 15px;
+    cursor: pointer;
+  }
+
+  .meniu ul {
+    display: none;
+    flex-direction: column;
+    height: auto;
+    border-top: 1px solid #dddddd;
+  }
+
+  .bifa:checked ~ ul {
+    display: flex;
+  }
+
+  .meniu li a {
+    height: 46px;
+    padding: 0 15px;
+    line-height: 46px;
+    font-size: 16px;
+    border-bottom: 1px solid #eeeeee;
+  }
+
+  .filtre-eticheta {
+    display: flex;
+    align-items: center;
+    padding: 14px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  .filtre-eticheta .ico {
+    margin-right: 12px;
+  }
+
+  .filtre-continut {
+    display: none;
+    border-top: 1px solid #dddddd;
+  }
+
+  .bifa:checked ~ .filtre-continut {
+    display: block;
+  }
+
+  .topbar {
+    height: auto;
+    padding: 6px 10px;
+    line-height: 18px;
+  }
+
+  .hero,
+  .hero-continut {
+    height: auto;
+  }
+
+  .hero-continut {
+    flex-direction: column;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .hero-text {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+    line-height: 38px;
+  }
+
+  .hero-imagine {
+    width: 100%;
+  }
+
+  .categorii {
+    flex-wrap: wrap;
+  }
+
+  .categorie {
+    width: 31%;
+    margin-bottom: 15px;
+  }
+
+  .produse {
+    flex-wrap: wrap;
+  }
+
+  .produs {
+    width: 48%;
+    margin-bottom: 20px;
+  }
+
+  .sectiune {
+    padding-top: 35px;
+  }
+
+  .promo,
+  .newsletter {
+    height: auto;
+  }
+
+  .promo-continut,
+  .newsletter-continut {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding-top: 30px;
+    padding-bottom: 30px;
+  }
+
+  .promo-continut .buton {
+    margin-top: 20px;
+  }
+
+  .newsletter h2 {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .newsletter-formular {
+    width: 100%;
+  }
+
+  .newsletter-formular input {
+    width: 100%;
+  }
+
+  .newsletter-formular button {
+    width: 120px;
+  }
+
+  .avantaje-continut {
+    flex-wrap: wrap;
+  }
+
+  .avantaj {
+    width: 48%;
+    margin-bottom: 20px;
+  }
+
+  .subsol-continut {
+    flex-wrap: wrap;
+  }
+
+  .coloana {
+    width: 48%;
+    margin-bottom: 20px;
+  }
+
+  .catalog,
+  .profil,
+  .cos {
+    flex-direction: column;
+  }
+
+  .filtre,
+  .profil-meniu {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+
+  .lista,
+  .profil-continut,
+  .cos-produse,
+  .sumar {
+    width: 100%;
+  }
+
+  .sortare {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .sortare form {
+    margin-top: 10px;
+  }
+
+  .card {
+    width: 48%;
+  }
+
+  .card img {
+    height: 150px;
+  }
+
+  .profil-sus {
+    flex-direction: column-reverse;
+  }
+
+  .formular-profil {
+    width: 100%;
+  }
+
+  .poza {
+    margin-bottom: 25px;
+  }
+
+  .dorinta {
+    width: 100%;
+  }
+
+  .cos-produse {
+    margin-bottom: 25px;
+  }
+
+  .cos-rand {
+    flex-wrap: wrap;
+  }
+
+  .cos-rand img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .cos-info {
+    width: 55%;
+  }
+
+  .cos-pret {
+    margin-top: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    font-size: 26px;
+  }
+
+  .hero-text h1 {
+    font-size: 26px;
+    line-height: 34px;
+  }
+
+  .sectiune h2 {
+    font-size: 24px;
+  }
+
+  .categorie {
+    width: 48%;
+  }
+
+  .categorie span {
+    font-size: 15px;
+  }
+
+  .avantaj,
+  .coloana {
+    width: 100%;
+  }
+
+  .newsletter-formular button {
+    width: 110px;
+    font-size: 13px;
+  }
+
+  .paginare a {
+    margin: 0 2px;
+  }
+
+  .gol .sageata {
+    display: none;
+  }
+
+  .cos-rand {
+    justify-content: flex-start;
+  }
+
+  .cos-info {
+    width: 60%;
+    margin-left: 12px;
+  }
+
+  .cos-pret,
+  .cos-sterge {
+    margin-top: 12px;
+    margin-right: 20px;
+  }
 }
