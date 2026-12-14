@@ -218,6 +218,10 @@ img {
 }
 
 .hero-imagine {
+  width: 100%;
+  max-width: 520px;
+  object-fit: contain;
+  display: block;
   width: 560px;
   height: 360px;
 }
@@ -230,9 +234,18 @@ img {
 .categorie {
   width: 180px;
   text-align: center;
+  text-decoration: none;
+  color: inherit;
+  width: 180px;
+  text-align: center;
 }
 
 .categorie img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
   width: 180px;
   height: 240px;
   margin-bottom: 10px;
@@ -257,6 +270,11 @@ img {
 }
 
 .produs img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
   width: 285px;
   height: 360px;
   margin-bottom: 12px;
@@ -584,6 +602,14 @@ img {
   margin-bottom: 12px;
 }
 
+.card-img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
 .card h3 {
   font-size: 15px;
   margin-bottom: 6px;
@@ -795,6 +821,12 @@ img {
   color: #c8372d;
 }
 
+.wishlist-img{
+  height: 30%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
 .dorinta-info {
   padding: 15px;
 }
@@ -870,6 +902,16 @@ img {
 
 .cos-rand:last-child {
   border-bottom: none;
+}
+
+.img-cos {
+  width: 110px;
+  height: 110px;
+  object-fit: cover;
+  object-position: center 20%;
+  border-radius: 4px;
+  display: block;
+  flex-shrink: 0;
 }
 
 .cos-rand img {
